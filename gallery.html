@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website</title>
+  <link rel="icon" type="image/x-icon" href="/assets/img/logo.png">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- data aosss -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+</head>
+
+<body class="font-sans bg-white/50 text-gray-800">
+
+<header class="py-5 bg-blue-500/50  backdrop-blur-md sticky top-0 z-50 text-primary">
+    <div class="flex justify-between  px-5 lg:px-20">
+      <a href="index.html" class="text-xl font-bold text-indigo-600">Kelly</a>
+
+      <div class="w-full flex justify-center">
+        <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-center">
+          <a href="index.html" class="hover:text-red-700 font-medium">Home</a>
+          <a href="about.html" class="hover:text-red-700 font-medium">About</a>
+          <a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</a>
+          <a href="team.html" class="hover:text-red-700 font-medium">Team</a>
+          <a href="event.html" class="hover:text-red-700 font-medium">Event</a>
+          <a href="blog.html" class="hover:text-red-700 font-medium">Blog</a>
+          <a href="contact.html" class="hover:text-red-700 font-medium">Contact</a>
+        </nav>
+      </div> 
+    </div>
+  </header>
+  <main data-aos="fade-up" data-aos-duration="2000" class="main">
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section  px-4 py-16">
+      <div class="container section-title text-center" >
+        <h2 class="text-3xl font-semibold mb-4">Gallery</h2>
+        <p class="text-lg text-gray-500">Explore our beautiful collection of images.</p>
+      </div><!-- End Section Title -->
+  
+      <div class="container">
+        <div class="relative">
+          <!-- Swiper Carousel -->
+          <div class="swiper mySwiper">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+              <!-- Image Slides -->
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 1" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 2" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 3" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 3" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 3" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 3" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/img/o.jpg" alt="Gallery Image 3" class="rounded-lg shadow-md w-full h-60 object-cover hover:scale-105 transition duration-300">
+              </div>
+              <!-- Add more images as needed -->
+            </div>
+  
+            <!-- Navigation buttons -->
+            
+    </section><!-- End Gallery Section -->
+  
+  </main>
+  
+  
+
+  <footer class="bg-blue-500/50  text-gray-800 py-10">
+    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+  
+      <!-- Logo & Description -->
+      <div>
+        <h3 class="text-2xl font-semibold mb-3">YourLogo</h3>
+        <p class="text-sm">Creating meaningful digital experiences with passion and precision.</p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-x">
+          <li><a href="about.html" class="hover:text-red-700 font-medium">About</a></li>
+          <li><a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</li>
+          <li><a href="team.html" class="hover:text-red-700 font-medium">Team</a></li>
+        <li><a href="event.html" class="hover:text-red-700 font-medium">Event</a></li>
+          <li><a href="blog.html" class="hover:text-red-700 font-medium">Blog</a></li>
+          <li><a href="contact.html" class="hover:text-red-700 font-medium">Contact</a></li>
+          
+        </ul>
+      </div>
+  
+      <!-- Socials -->
+      <div>
+        <h4 class="text-xl font-semibold mb-4">Follow Us</h4>
+        <div class="flex space-x-4">
+          <a href="#" class="hover:text-red-700"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="hover:text-red-700"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="hover:text-red-700"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+  
+    </div>
+  
+    <!-- Bottom -->
+    <div class="text-center text-sm text-gray-800 mt-10 border-t border-gray-700 pt-4">
+      &copy; 2025 YourName. All rights reserved.
+    </div>
+  </footer>
+    <!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+  </body>
+  
+  </html>

@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.11.3",
+    "swiper": "^11.2.6",
+    "tailwindcss-animate": "^1.0.7"
+  }
+}
