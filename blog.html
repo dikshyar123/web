@@ -6,131 +6,167 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Website</title>
   <link rel="icon" type="image/x-icon" href="/assets/img/logo.png">
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Foots (optional) -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+  </style>
 </head>
 
-<body class="font-sans bg-white/50 text-gray-800">
+<body class="font-sans bg-white text-gray-800">
 
-  <header class="py-5 bg-blue-500/50 backdrop-blur-md sticky top-0 z-50 text-primary">
-    <div class="flex justify-between px-5 lg-px-20">
+  <!-- Header -->
+  <header class="py-5 bg-black sticky top-0 z-50 text-white shadow-md">
+    
+    <div class="flex justify-between items-center px-5 lg:px-20">
+      <a href="index.html" class="text-2xl font-bold">Website</a>
+      <nav class="hidden md:flex flex-wrap justify-center gap-x-6 text-sm font-medium" id="desktop-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="career.html">Careers</a>
+        <a href="team.html">Team</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>  
 
-      <a href="index.html" class="text-xl font-bold text-indigo-600">Kelly</a>
-      <div class="w-full flex justify-center">
-        <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-center">
-          <a href="index.html" class="hover:text-red-700 font-medium">Home</a>
-          <a href="about.html" class="hover:text-red-700 font-medium">About</a>
-          <a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</a>
-          <a href="team.html" class="hover:text-red-700 font-medium">Team</a>
-          <a href="event.html" class="hover:text-red-700 font-medium">Event</a>
-          <a href="blog.html" class="hover:text-red-700 font-medium">Blog</a>
-          <a href="contact.html" class="hover:text-red-700 font-medium">Contact</a>
-        <!-- <i class="mobile-nav-toggle d-xl-none bi bi-list"></i> -->
       </nav>
+      <a href="form.html" class="bg-gradient-to-r from-purple-600 to-red-800 hover:from-red-700 hover:to-red-900 text-white font-semibold rounded-full text-sm py-2 px-5 shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300 ease-in-out">
+          Drive with Company
+        </a>
+      <div class="md:hidden">
+        <button id="mobile-menu-btn"><i class="bi bi-list text-2xl"></i></button>
       </div>
-
+    </div>
+    <div class="md:hidden hidden flex-col items-start gap-y-3 px-5 pt-3 pb-4 bg-red-800" id="mobile-menu">
+      <a href="index.html" class="block text-sm">Home</a>
+      <a href="about.html" class="block text-sm">About</a>
+      <a href="career.html" class="block text-sm">Careers</a>
+      <a href="team.html" class="block text-sm">Team</a>
+      <a href="faq.html" class="block text-sm">FAQ</a>
+      <a href="blog.html" class="block text-sm">Blog</a>
+      <a href="contact.html" class="block text-sm">Contact</a>
     </div>
   </header>
 
-  <main class="main bg-gray-50 min-h-screen p-8">
-    <section class="max-w-5xl mx-auto">
-      <h1 class="text-4xl font-bold text-gray-800 mb-8 text-center">Our Latest Blogs</h1>
-  
-      <!-- Blog List -->
-       <div class="container ms-auto px-4">
-      <div class="grid gap-8  md:grid-cols-2 lg:grid-cols-3">
-        
-        <!-- Blog Card -->
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-          <img src="assets/img/3.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-          <div class="p-5">
-            <h2 class="text-xl font-semibold text-gray-800 mb-2">How to Start Coding in 2025</h2>
-            <p class="text-gray-600 text-sm mb-4">Kickstart your tech journey with these beginner-friendly tips and tricks.</p>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
-          </div>
-        </div>
-  
-        <!-- Repeat for more blog cards -->
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-          <img src="assets/img/7.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-          <div class="p-5">
-            <h2 class="text-xl font-semibold text-gray-800 mb-2">UI/UX Trends You Should Know</h2>
-            <p class="text-gray-600 text-sm mb-4">Discover the latest design trends that are shaping user experiences in 2025.</p>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
-          </div>
-        </div>
-  
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-          <img src="assets/img/k.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-          <div class="p-5">
-            <h2 class="text-xl font-semibold text-gray-800 mb-2">Boost Productivity with These Tools</h2>
-            <p class="text-gray-600 text-sm mb-4">From planning apps to focus music—explore what helps developers stay on track.</p>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
-          </div>
+  <main data-aos="fade-up" data-aos-duration="2000">
+    <section class="py-16 px-4 bg-gradient-to-br bg-gray-50">
+      <h1 data-aos="fade-up" class="text-3xl sm:text-4xl font-bold text-gray-800 mb-10 text-center">
+        Our Latest Blogs
+      </h1>
+
+      <!-- Blog Grid -->
+      <div class="grid gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Reusable Blog Card -->
+        <div data-aos="fade-up" data-aos-delay="100" class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <a href="blog-details.html">
+            <img src="assets/img/3.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h2 class="text-xl font-semibold mb-2">How to Start Coding in 2025</h2>
+              <p class="text-gray-600 text-sm mb-4">Kickstart your tech journey with beginner-friendly tips.</p>
+              <span class="text-blue-600 font-medium hover:underline">Read More →</span>
+            </div>
+          </a>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-          <img src="assets/img/k.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-          <div class="p-5">
-            <h2 class="text-xl font-semibold text-gray-800 mb-2">Boost Productivity with These Tools</h2>
-            <p class="text-gray-600 text-sm mb-4">From planning apps to focus music—explore what helps developers stay on track.</p>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
-          </div>
+        <!-- More blog cards (copy format above and change content/image) -->
+        <div data-aos="fade-up" data-aos-delay="200" class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <a href="blog-details.html">
+            <img src="assets/img/7.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h2 class="text-xl font-semibold mb-2">UI/UX Trends You Should Know</h2>
+              <p class="text-gray-600 text-sm mb-4">Discover the latest design trends shaping 2025.</p>
+              <span class="text-blue-600 font-medium hover:underline">Read More →</span>
+            </div>
+          </a>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-          <img src="assets/img/k.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-          <div class="p-5">
-            <h2 class="text-xl font-semibold text-gray-800 mb-2">Boost Productivity with These Tools</h2>
-            <p class="text-gray-600 text-sm mb-4">From planning apps to focus music—explore what helps developers stay on track.</p>
-            <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
-          </div>
+        <!-- Repeat for other blogs -->
+        <div data-aos="fade-up" data-aos-delay="300" class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden">
+          <a href="blog-details.html">
+            <img src="assets/img/k.jpg" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-5">
+              <h2 class="text-xl font-semibold mb-2">Boost Productivity with These Tools</h2>
+              <p class="text-gray-600 text-sm mb-4">Apps and tips to stay on track as a developer.</p>
+              <span class="text-blue-600 font-medium hover:underline">Read More →</span>
+            </div>
+          </a>
         </div>
-  
-  
+
+        <!-- Add the remaining blog cards here... -->
       </div>
-    </div>
     </section>
   </main>
-  
 
-  <footer class="bg-blue-500/50  text-gray-800 py-10">
-    <div class="container mx-auto px-4 grid grid-cols-1  md:grid-cols-3 gap-8">
+  <!-- Footer -->
+  <footer class="bg-gray-500 text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
       <div>
-        <h3 class="text-2xl font-semibold mb-3">Kelly</h3>
-        <p class="text-sm"> Creating meaningful digital experiences with passion and precision.</p>
+        <h3 class="text-xl font-semibold mb-3">Website</h3>
+        <p class="text-sm">Creating meaningful digital experiences with passion and precision.</p>
       </div>
-
       <div>
         <h4 class="font-semibold mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-x">
-          <li><a href="about.html" class="hover:text-red-700 font-medium">About</a></li>
-          <li><a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</a></li>
-          <li><a href="team.html" class="hover:text-red-700 font-medium">Team</a></li>
-          <li><a href="Event.html" class="hover:text-red-700 font-medium">Event</a></li>
-          <li><a href="blog.html" class="hover:text-red-700 font-medium">Blog</a></li>
-          <li><a href="contact.html" class="hover:text-red-700 font-medium">Contact</a></li>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html">About</a></li>
+          <li><a href="career.html">Careers</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-
       <div>
-        <h4 class="text-xl font-semibold mb-4">Follow Us</h4>
+        <h4 class="font-semibold mb-4">Contact Us</h4>
+        <ul class="text-sm space-y-2">
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-geo-alt-fill text-black"></i><span>gwarko,112123</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-envelope-fill text-black"></i><span>info@gmail.com</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-telephone-fill text-black"></i><span>9834567899</span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4">Follow Us</h4>
         <div class="flex space-x-4">
-          <a href="#" class="hover:text-red-700"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/" class="bg-red-600 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/" class="bg-pink-500 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com/" class="bg-blue-500 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-twitter"></i>
+          </a>
+          <a href="https://www.linkedin.com/" class="bg-blue-500 p-2 rounded-full hover:bg-red-300 transition">
+            <i class="bi bi-linkedin"></i>
+          </a>
         </div>
       </div>
     </div>
-    <!-- bottom  -->
-     <div class="text-center text-sm text-gray-800 mt-10 border-t border-gray-700 pt-4">
-      &copy; 2025 YourName. All rights reserved.</div>
-     </footer>
+    <div class="text-center text-sm font-bold mt-10 border-t border-white/30 pt-4">
+      &copy; 2025 Kelly. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 800 });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
 
 </body>
 

@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,188 +9,171 @@
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts (optional) -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        keyframes: {
-          fadeIn: {
-            '0%': { opacity: '0', transform: 'scale(1.05)' },
-            '100%': { opacity: '1', transform: 'scale(1)' },
-          },
-        },
-        animation: {
-          fadeIn: 'fadeIn 2.2s ease-out forwards',
-        }
-      }
-    }
-  }
-</script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-<!-- AOS CSS -->
-<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Custom Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
 </head>
 
-<body class="font-sans bg-white/50 text-gray-800">
+<body class="font-sans bg-white text-gray-800">
 
   <!-- Header -->
-  <header class="py-5  bg-blue-500/50  backdrop-blur-md sticky top-0 z-50 text-primary">
+  <header class="py-5 bg-black sticky top-0 z-50 text-white shadow-md">
     <div class="flex justify-between items-center px-5 lg:px-20">
-      <a href="index.html" class="text-xl font-bold text-indigo-800">Kelly</a>       
-
-      <div class="w-full md:flex justify-center">
-        <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-center">
-          <a href="index.html" class="hover:text-red-700 font-medium">Home</a>
-          <a href="about.html" class="hover:text-red-700 font-medium">About</a>
-          <a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</a>
-          <a href="team.html" class="hover:text-red-700 font-medium">Team</a>
-          <a href="event.html" class="hover:text-red-700 font-medium">Event</a>
-          <a href="blog.html" class="hover:text-red-700 font-medium">Blog</a>
-          <a href="contact.html" class="hover:text-red-700 font-medium">Contact</a>
-        </nav>
-      </div>
-      
-
-     
-
-      <!-- Mobile menu icon -->
+      <a href="index.html" class="text-2xl font-bold">Website</a>
+      <nav class="hidden md:flex flex-wrap justify-center gap-x-6 text-sm font-medium" id="desktop-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="career.html">Careers</a>
+        <a href="team.html">Team</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>  
+      </nav>
+      <a href="form.html" class="bg-gradient-to-r from-purple-600 to-red-800 hover:from-red-700 hover:to-red-900 text-white font-semibold rounded-full text-sm py-2 px-5 shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300 ease-in-out">
+        Drive with Company
+      </a>
       <div class="md:hidden">
-        <button id="mobile-menu-btn" class="text-gray-600">
-          <i class="bi bi-list text-2xl"></i>
-        </button>
+        <button id="mobile-menu-btn"><i class="bi bi-list text-2xl"></i></button>
       </div>
+    </div>
+    <div class="md:hidden hidden flex-col items-start gap-y-3 px-5 pt-3 pb-4 bg-red-800" id="mobile-menu">
+      <a href="index.html" class="block text-sm">Home</a>
+      <a href="about.html" class="block text-sm">About</a>
+      <a href="career.html" class="block text-sm">Careers</a>
+      <a href="team.html" class="block text-sm">Team</a>
+      <a href="faq.html" class="block text-sm">FAQ</a>
+      <a href="blog.html" class="block text-sm">Blog</a>
+      <a href="contact.html" class="block text-sm">Contact</a>
     </div>
   </header>
 
   <!-- Hero Section -->
-<!-- Hero Section -->
-<section class="relative overflow-hidden">
-  <img src="assets/img/home.jpg" alt=""
-    class="w-full h-[400px] object-cover transform scale-100 opacity-0 animate-fadeIn" />
-
-  <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
-    <div class="text-center text-white max-w-2xl px-4">
-      <h2 data-aos="fade-up" data-aos-duration="1000" class="text-4xl font-bold mb-4">Website</h2>
-      <p data-aos="fade-up" data-aos-duration="1000" class="mb-6">
-        At TechNova, we specialize in creating cutting-edge digital solutions tailored to your business needs. With a passionate team and a decade of experience, we build technology that transforms visions into reality.
-      </p>
-      <a data-aos="fade-up" data-aos-duration="1000" href="about.html"
-        class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg font-semibold">
-        About Us
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Events Section -->
-<section class="py-16 bg-gray-50">
-  <div class="max-w-6xl mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center mb-12">Upcoming Events</h2>
-    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-      <!-- Event Card 1 -->
-      <div class="swiper-slide bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition duration-300 ease-in-out">
-        <img src="assets/img/k.jpg" class="w-full h-56 object-cover rounded-lg mb-4" />
-        <h4 class="text-2xl font-semibold text-gray-800 mb-1">Tech Conference 2025</h4>
-        <p class="text-sm text-gray-500 mb-2">May 15, 2025</p>
-        <p class="text-gray-600 mb-4">Join us for a day of insightful talks and networking.</p>
-        <a href="event.html" 
-          class="inline-block px-5 py-2 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition">
-          Learn More
-        </a>
-      </div>
-      <!-- Event Card 2 -->
-      <div class="swiper-slide bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition duration-300 ease-in-out">
-        <img src="assets/img/l.jpg" class="w-full h-56 object-cover rounded-lg mb-4" />
-        <h4 class="text-2xl font-semibold text-gray-800 mb-1">UI/UX Design Meetup</h4>
-        <p class="text-sm text-gray-500 mb-2">June 5, 2025</p>
-        <p class="text-gray-600 mb-4">Learn design trends and tools with top-notch designers.</p>
-        <a href="event.html"
-          class="inline-block px-5 py-2 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition">
-          Learn More
-        </a>
+  <section class="relative h-[70vh] bg-cover bg-center bg-fixed" style="background-image: url('assets/img/home.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex justify-center items-center">
+      <div  data-aos="fade-up" data-aos-duration="600"class="text-center text-white px-6 py-8">
+        <h2 class="text-3xl md:text-5xl font-bold mb-4">Drive with Veyo</h2>
+        <p class="text-sm md:text-base max-w-2xl mx-auto mb-6">
+          At Veyo, we help get people to and from their medical appointments. We're looking to partner with quality drivers in Arizona, Connecticut, Florida, Michigan, Missouri, Ohio, Texas, and Wisconsin.
+        </p>
+        <p class="text-sm md:text-base max-w-2xl mx-auto">
+          The Veyo IDP program is now known as VeyoRide. More details will be coming soon! Nothing is changing in the way you work with us.
+        </p>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Blog Section -->
-<section class="py-16">
-  <div class="max-w-6xl mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center mb-12">Latest Blogs</h2>
-    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-      <!-- Blog Card 1 -->
-      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-        <img src="assets/img/3.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-        <div class="p-5">
-          <h2 class="text-xl font-semibold text-gray-800 mb-2">How to Start Coding in 2025</h2>
-          <p class="text-gray-600 text-sm mb-4">Kickstart your tech journey with these beginner-friendly tips and tricks.</p>
-          <a href="blog.html" class="text-blue-600 font-medium hover:underline">Read More →</a>
+  <!-- About Section -->
+  <a href="about.html">
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div data-aos="fade-right">
+          <img src="assets/img/l.jpg" alt="About Image" class="rounded-lg shadow-lg w-full object-cover">
+        </div>
+        <div data-aos="fade-left">
+          <h2 class="text-3xl font-bold text-red-600 mb-4">About Our Company</h2>
+          <p class="text-gray-700 text-base leading-relaxed">
+            At Kelly, we specialize in developing cutting-edge IT solutions designed to optimize business operations, improve productivity, and fuel growth. Our team works closely with clients to create customized software. Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          </p>
+          <button class="bg-blue-600 hover:bg-blue-800 text-white font-semibold px-6 py-2 rounded-full shadow-md transition-all duration-300 ease-in-out mt-4">
+            Learn More
+          </button>
         </div>
       </div>
-      <!-- Blog Card 2 -->
-      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
-        <img src="assets/img/7.jpg" alt="Blog Image" class="w-full h-48 object-cover">
-        <div class="p-5">
-          <h2 class="text-xl font-semibold text-gray-800 mb-2">UI/UX Trends You Should Know</h2>
-          <p class="text-gray-600 text-sm mb-4">Discover the latest design trends that are shaping user experiences in 2025.</p>
-          <a href="blog.html" class="text-blue-600 font-medium hover:underline">Read More →</a>
+    </section>
+  </a>
+
+  <!-- Blog Section -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl sm:text-3xl font-bold text-center mb-12 text-blue-700" data-aos="fade-up">Latest Blogs</h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div data-aos="fade-up" data-aos-delay="300" class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
+          <img src="assets/img/l.jpg" class="w-full h-48 object-cover" alt="Blog Image">
+          <div class="p-5">
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">Design Systems: The Future of UI/UX</h3>
+            <p class="text-gray-600 text-sm mb-4">How design systems streamline development and enhance consistency.</p>
+            <a href="blog.html" class="text-blue-600 font-medium hover:underline">Read More →</a>
+          </div>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="300" class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
+          <img src="assets/img/l.jpg" class="w-full h-48 object-cover" alt="Blog Image">
+          <div class="p-5">
+            <h3 class="text-lg sm:text-xl font-semibold mb-2">Design Systems: The Future of UI/UX</h3>
+            <p class="text-gray-600 text-sm mb-4">How design systems streamline development and enhance consistency.</p>
+            <a href="blog.html" class="text-blue-600 font-medium hover:underline">Read More →</a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  
   <!-- Footer -->
-  <footer class="bg-blue-500/50  text-gray-800 py-10">
-    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
-  
-      <!-- Logo & Description -->
+  <footer class="bg-gray-500 text-white py-10">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
       <div>
-        <h3 class="text-2xl font-semibold mb-3">YourLogo</h3>
+        <h3 class="text-xl font-semibold mb-3">Website</h3>
         <p class="text-sm">Creating meaningful digital experiences with passion and precision.</p>
       </div>
-  
-      <!-- Quick Links -->
       <div>
         <h4 class="font-semibold mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-x">
-          <li><a href="about.html" class="hover:text-red-700 font-medium">About</a></li>
-          <li><a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</li>
-          <li><a href="team.html" class="hover:text-red-700 font-medium">Team</a></li>
-        <li><a href="event.html" class="hover:text-red-700 font-medium">Event</a></li>
-          <li><a href="blog.html" class="hover:text-red-700 font-medium">Blog</a></li>
-          <li><a href="contact.html" class="hover:text-red-700 font-medium">Contact</a></li>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html">About</a></li>
+          <li><a href="career.html">Careers</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-  
-      <!-- Socials -->
       <div>
-        <h4 class="text-xl font-semibold mb-4">Follow Us</h4>
+        <h4 class="font-semibold mb-4">Contact Us</h4>
+        <ul class="text-sm space-y-2">
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-geo-alt-fill text-black"></i><span>gwarko,112123</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-envelope-fill text-black"></i><span>info@gmail.com</span>
+          </li>
+          <li class="flex items-center space-x-2">
+            <i class="bi bi-telephone-fill text-black"></i><span>9834567899</span>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4">Follow Us</h4>
         <div class="flex space-x-4">
-          <a href="#" class="hover:text-red-700"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-linkedin"></i></a>
+          <a href="https://www.facebook.com/" class="bg-red-600 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/" class="bg-pink-500 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com/" class="bg-blue-500 p-2 rounded-full hover:bg-yellow-300 transition">
+            <i class="bi bi-twitter"></i>
+          </a>
+          <a href="https://www.linkedin.com/" class="bg-blue-500 p-2 rounded-full hover:bg-red-300 transition">
+            <i class="bi bi-linkedin"></i>
+          </a>
         </div>
       </div>
-  
     </div>
-  
-    <!-- Bottom -->
-    <div class="text-center text-sm text-gray-800 mt-10 border-t border-gray-700 pt-4">
-      &copy; 2025 YourName. All rights reserved.
+    <div class="text-center text-sm font-bold mt-10 border-t border-white/30 pt-4">
+      &copy; 2025 Kelly. All rights reserved.
     </div>
   </footer>
-   
-<!-- AOS JS -->
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init();
-</script>
 
-  </body>
-  
-  </html>
+  <!-- AOS JS & Mobile Toggle -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>

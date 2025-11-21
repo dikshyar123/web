@@ -1,227 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Kelly</title>
+    <link rel="icon" type="image/x-icon" href="/assets/img/logo.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+      }
+    </style>
+  </head>
+  <body class="font-sans bg-white text-gray-800">
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Website</title>
-  <link rel="icon" type="image/x-icon" href="/assets/img/logo.png">
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Fonts (optional) -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-</head>
-
-<body class="font-sans bg-white/50  text-gray-800">
-
-  <!-- Header -->
-  <header class="py-5 bg-blue-500/50 backdrop-blur-md sticky top-0 z-50 text-primary">
-    <div class="flex justify-between items-center px-5 lg:px-20">
-      <a href="index.html" class="text-xl font-bold text-indigo-800">Kelly</a>
-
-      <div class="w-full flex justify-center">
-        <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-center">
-          <a href="index.html" class="hover:text-red-700 font-medium">Home</a>
-          <a href="about.html" class="hover:text-red-700 font-medium">About</a>
-          <a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</a>
-          <a href="team.html" class="hover:text-red-700 font-medium">Team</a>
-          <a href="event.html" class="hover:text-red-700 font-medium">Event</a>
-          <a href="blog.html" class="hover:text-red-700 font-medium">Blog</a>
-          <a href="contact.html" class="hover:text-red-700 font-medium">Contact</a>
+    <!-- Header -->
+    <header class="py-5 bg-black sticky top-0 z-50 text-white shadow-md">
+      <div class="flex justify-between items-center px-5 lg:px-20">
+        <a href="index.html" class="text-2xl font-bold">Website</a>
+        <nav class="hidden md:flex flex-wrap justify-center gap-x-6 text-sm font-medium" id="desktop-menu">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="career.html">Careers</a>
+          <a href="team.html">Team</a>
+          <a href="faq.html">FAQ</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>  
         </nav>
-      </div>
-      
-          <!-- <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li> -->
-
-    </div>
-  </header>
-
- <div data-aos="fade-up" data-aos-duration="000">
-  <main class="bg-white text-gray-800 " >
-
-    <!-- About Section -->
-    <section  id="about" class="py-16">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold mb-4 text-blue-600">About Us</h2>
-        <p class="text-lg text-gray-600 max-w-2xl mx-auto">At TechNova, we specialize in creating cutting-edge digital solutions tailored to your business needs. With a passionate team and a decade of experience, we build technology that transforms visions into reality.</p>
-      </div>
-  
-      <div class="container mx-auto px-4 mt-12 flex flex-col md:flex-row items-center gap-12">
-        <div class="md:w-1/2">
-          <img src="assets/img/o.jpg" alt="Company Building" class="rounded-lg shadow-md">
+        <a href="form.html" class="bg-gradient-to-r from-purple-600 to-red-800 hover:from-red-700 hover:to-red-900 text-white font-semibold rounded-full text-sm py-2 px-5 shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300 ease-in-out">
+            Drive with Company
+          </a>
+        <div class="md:hidden">
+          <button id="mobile-menu-btn"><i class="bi bi-list text-2xl"></i></button>
         </div>
-        <div class="md:w-1/2 text-left">
-          <h3 class="text-2xl font-semibold text-gray-700 mb-4">Who We Are</h3>
-          <p class="text-gray-600 mb-4">Founded in 2015, TechNova has grown from a small tech studio into a full-scale development and design powerhouse. Our mission is to empower businesses through innovative technology.</p>
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-700">
-            <li><strong>Founded:</strong> May 2015</li>
-            <li><strong>Headquarters:</strong> Brisbane, Australia</li>
-            <li><strong>Email:</strong> contact@technova.com</li>
-            <li><strong>Support:</strong> Available 24/7</li>
+      </div>
+      <div class="md:hidden hidden flex-col items-start gap-y-3 px-5 pt-3 pb-4 bg-red-800" id="mobile-menu">
+        <a href="index.html" class="block text-sm">Home</a>
+        <a href="about.html" class="block text-sm">About</a>
+        <a href="career.html" class="block text-sm">Careers</a>
+        <a href="team.html" class="block text-sm">Team</a>
+        <a href="faq.html" class="block text-sm">FAQ</a>
+        <a href="blog.html" class="block text-sm">Blog</a>
+        <a href="contact.html" class="block text-sm">Contact</a>
+      </div>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- About Us and Core Values Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <!-- About Us Image -->
+        <div data-aos="fade-right">
+          <img src="assets/img/l.jpg" alt="About Image" class="rounded-lg shadow-lg w-full object-cover">
+        </div>
+        <div data-aos="fade-left">
+          <h2 class="text-3xl font-bold text-red-600 mb-4">About Our Company</h2>
+          <p class="text-gray-700 text-base leading-relaxed">
+            At Kelly, we specialize in developing cutting-edge IT solutions designed to optimize business operations,
+            improve productivity, and fuel growth. Our team works closely with clients to create customized software.
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod, voluptatem? Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem aspernatur praesentium laborum repellendus, ex ipsa impedit. Eos error facilis consectetur molestias, a ut delectus temporibus non quisquam, ipsam consequuntur dolore, officiis blanditiis magni ex quo perspiciatis reiciendis ipsa hic. Voluptatum ipsa illo veritatis quisquam odio, sed eius veniam fugiat, maiores quas sit vero suscipit consequuntur hic quibusdam impedit quis possimus quidem ab dignissimos excepturi aperiam? Labore, vitae similique? Earum ullam est error sunt quisquam asperiores veniam repudiandae suscipit explicabo accusamus? Repellendus enim doloribus, neque, suscipit laudantium, nemo tenetur aspernatur sunt repellat accusantium odio illo maiores rem molestias molestiae eveniet vero.
+          </p>
+        </div>
+      </div>
+
+      <!-- New Description Below Image -->
+      <div data-aos="fade-up" class="max-w-6xl mx-auto px-4 mt-8 text-center">
+        <p class="text-gray-700 text-base leading-relaxed">
+          Kelly is committed to providing innovative and reliable solutions that empower businesses to thrive in a competitive digital world. Our team’s diverse expertise in technology and client relationship management helps us deliver high-impact projects that consistently exceed expectations. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente reprehenderit et mollitia perspiciatis ad voluptates officiis beatae expedita vitae laborum architecto consectetur inventore cum assumenda excepturi iure dolor error, consequuntur facilis facere necessitatibus aliquam tempore! Tempore rem voluptas, tempora nihil quasi ipsum ad molestias, mollitia dolor aliquid quibusdam obcaecati laudantium neque exercitationem necessitatibus ab repellat similique dignissimos. Maxime, veritatis? Aut, molestiae distinctio optio deleniti saepe perspiciatis? Neque dignissimos aut odit numquam esse voluptates nulla sequi exercitationem? Dignissimos harum voluptate, recusandae ab minus saepe nobis porro dolores qui quasi ipsum! Incidunt deserunt ipsum mollitia ducimus amet cum architecto optio ex inventore.
+        </p>
+      </div>
+
+      <div class="relative h-[50vh] bg-cover bg-center bg-fixed" style="background-image: url('assets/img/drive.jpg');">
+        <div class="absolute inset-0 bg-black opacity-40"></div> <!-- Dark Overlay for readability -->
+        <!-- Centering Content -->
+        <div class="max-w-6xl mx-auto px-4 h-full flex flex-col justify-center items-center relative z-10 text-center text-white">
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+            <div data-aos="zoom-in">
+              <h3 class="text-5xl font-bold mb-2">22</h3>
+              <p class="opacity-80">Years of Experience</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="100">
+              <h3 class="text-5xl font-bold mb-2">50+</h3>
+              <p class="opacity-80">Team Members</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+              <h3 class="text-5xl font-bold mb-2">2000</h3>
+              <p class="opacity-80">Projects Completed</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+              <h3 class="text-5xl font-bold mb-2">699</h3>
+              <p class="opacity-80">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Values Section -->
+      <div class="text-center py-4 mb-12" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-2xl font-bold text-indigo-700 mb-4">Our Cores</h3>
+        <p class="text-gray-600 max-w-xl mx-auto">
+          Our culture is built around five key attributes that differentiate us from our competition.
+        </p>
+      </div>
+
+      <!-- Core Values Grid with Images -->
+      <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-center justify-center items-center">
+        <!-- Mission Image -->
+        <div class="p-6 rounded-lg shadow-sm border" data-aos="flip-left" data-aos-delay="200">
+          <h4 class="text-xl font-semibold text-indigo-600 mb-2">Our Mission</h4>
+          <p class="text-gray-600 italic">"Our mission is to provide innovative IT solutions that drive business growth and operational efficiency. Our values drive our success: Integrity in all actions."</p>
+        </div>
+
+        <div class="p-6 rounded-lg shadow-sm border" data-aos="flip-left" data-aos-delay="200">
+          <h4 class="text-xl font-semibold text-indigo-600 mb-2">Our Vision</h4>
+          <p class="text-gray-600 italic">"Our vision is to be a global leader in IT solutions, empowering businesses with transformative technologies that inspire growth, innovation, and success."</p>
+        </div>
+
+        <!-- Values Section -->
+        <div class="p-6 rounded-lg shadow-sm border" data-aos="flip-left" data-aos-delay="200">
+          <h4 class="text-xl font-semibold text-indigo-600 mb-2">Our Values</h4>
+          <p class="text-gray-600 italic">"Our values drive our success: Integrity in all actions, Innovation in solutions, Collaboration for shared growth, Customer-Centric focus, and a commitment to Excellence in everything we do."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-500 text-white py-10">
+      <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-semibold mb-3">Website</h3>
+          <p class="text-sm">Creating meaningful digital experiences with passion and precision.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="about.html">About</a></li>
+            <li><a href="career.html">Careers</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-      </div>
-    </section>
-  
-    <!-- Skills Section -->
-    <section id="skills" class="py-16 bg-gray-50">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-blue-600 mb-4">Our Expertise</h2>
-        <p class="text-lg text-gray-600 max-w-xl mx-auto mb-10">From front-end design to backend systems and cloud deployment, our team covers every aspect of digital product development.</p>
-  
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">Frontend</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-blue-500 h-4 rounded-full w-[95%]"></div>
-            </div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">Backend</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-green-500 h-4 rounded-full w-[90%]"></div>
-            </div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">UI/UX Design</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-purple-500 h-4 rounded-full w-[85%]"></div>
-            </div>
-          </div>
-          <div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">Cloud & DevOps</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-indigo-500 h-4 rounded-full w-[80%]"></div>
-            </div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">Mobile Development</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-yellow-500 h-4 rounded-full w-[70%]"></div>
-            </div>
-            <h4 class="text-left font-semibold text-gray-700 mb-2">CMS & E-commerce</h4>
-            <div class="w-full bg-gray-200 rounded-full h-4 mb-4">
-              <div class="bg-red-500 h-4 rounded-full w-[90%]"></div>
-            </div>
+        <div>
+          <h4 class="font-semibold mb-4">Contact Us</h4>
+          <ul class="text-sm space-y-2">
+            <li class="flex items-center space-x-2">
+              <i class="bi bi-geo-alt-fill text-black"></i><span>gwarko,112123</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <i class="bi bi-envelope-fill text-black"></i><span>info@gmail.com</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <i class="bi bi-telephone-fill text-black"></i><span>9834567899</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Follow Us</h4>
+          <div class="flex space-x-4">
+            <a href="https://www.facebook.com/" class="bg-red-600 p-2 rounded-full hover:bg-yellow-300 transition">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/" class="bg-pink-500 p-2 rounded-full hover:bg-yellow-300 transition">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.twitter.com/" class="bg-blue-500 p-2 rounded-full hover:bg-yellow-300 transition">
+              <i class="bi bi-twitter"></i>
+            </a>
+            <a href="https://www.linkedin.com/" class="bg-blue-500 p-2 rounded-full hover:bg-red-300 transition">
+              <i class="bi bi-linkedin"></i>
+            </a>
           </div>
         </div>
       </div>
-    </section>
-  
-    <!-- Stats Section -->
-    <section id="stats" class="py-16 bg-white">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-blue-600 mb-4">By the Numbers</h2>
-        <p class="text-lg text-gray-600 mb-10">Here’s what we’ve achieved so far with dedication and teamwork.</p>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div>
-            <p class="text-4xl font-bold text-blue-600">350+</p>
-            <p class="text-gray-600">Clients Served</p>
-          </div>
-          <div>
-            <p class="text-4xl font-bold text-blue-600">680+</p>
-            <p class="text-gray-600">Projects Completed</p>
-          </div>
-          <div>
-            <p class="text-4xl font-bold text-blue-600">1200+</p>
-            <p class="text-gray-600">Support Hours</p>
-          </div>
-          <div>
-            <p class="text-4xl font-bold text-blue-600">50+</p>
-            <p class="text-gray-600">Team Members</p>
-          </div>
-        </div>
+      <div class="text-center text-sm font-bold mt-10 border-t border-white/30 pt-4">
+        &copy; 2025 Kelly. All rights reserved.
       </div>
-    </section>
-  
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-16 bg-gray-50">
-      <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-blue-600 mb-4">Client Testimonials</h2>
-        <p class="text-lg text-gray-600 mb-10">Here’s what our partners say about working with TechNova.</p>
-        <div class="grid md:grid-cols-3 gap-8">
-          <div class="bg-white p-6 rounded-lg shadow-md">
-            <p class="text-gray-600 italic mb-4">"TechNova delivered our project ahead of time with outstanding quality. Highly professional team!"</p>
-            <h4 class="font-bold text-gray-800">Sarah Williams</h4>
-            <p class="text-sm text-gray-500">Marketing Manager, FinCorp</p>
-          </div>
-          <div class="bg-white p-6 rounded-lg shadow-md">
-            <p class="text-gray-600 italic mb-4">"We’ve been collaborating for 3 years now. Their work on our app ecosystem has been phenomenal."</p>
-            <h4 class="font-bold text-gray-800">James Lee</h4>
-            <p class="text-sm text-gray-500">CTO, Startify</p>
-          </div>
-          <div class="bg-white p-6 rounded-lg shadow-md">
-            <p class="text-gray-600 italic mb-4">"From design to deployment, TechNova guided us with clarity and delivered excellence."</p>
-            <h4 class="font-bold text-gray-800">Linda Novak</h4>
-            <p class="text-sm text-gray-500">Founder, GreenTech Solutions</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  
-  </main>
-  
- </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ once: true });
 
-  <!-- Footer -->
-  <footer class="bg-blue-500/50  text-gray-800 py-10">
-    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
-  
-      <!-- Logo & Description -->
-      <div>
-        <h3 class="text-2xl font-semibold mb-3">YourLogo</h3>
-        <p class="text-sm">Creating meaningful digital experiences with passion and precision.</p>
-      </div>
-  
-      <!-- Quick Links -->
-      <div>
-        <h4 class="font-semibold mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-x">
-          <li><a href="about.html" class="hover:text-red-700 font-medium">About</a></li>
-          <li><a href="gallery.html" class="hover:text-red-700 font-medium">Gallery</li>
-          <li><a href="team.html" class="hover:text-red-700 font-medium">Team</a></li>
-        <li><a href="event.html" class="hover:text-red-700 font-medium">Event</a></li>
-          <li><a href="blog.html" class="hover:text-red-700 font-medium">Blog</a></li>
-          <li><a href="contact.html" class="hover:text-red-700 font-medium">Contact</a></li>
-          
-        </ul>
-      </div>
-  
-      <!-- Socials -->
-      <div>
-        <h4 class="text-xl font-semibold mb-4">Follow Us</h4>
-        <div class="flex space-x-4">
-          <a href="#" class="hover:text-red-700"><i class="bi bi-facebook"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="hover:text-red-700"><i class="bi bi-linkedin"></i></a>
-        </div>
-      </div>
-  
-    </div>
-  
-    <!-- Bottom -->
-    <div class="text-center text-sm text-gray-800 mt-10 border-t border-gray-700 pt-4">
-      &copy; 2025 YourName. All rights reserved.
-    </div>
-  </footer>
-  <!-- AOS JS -->
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init();
-</script>
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
 
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
   </body>
-  
-  </html>
+</html>
